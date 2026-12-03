@@ -24,7 +24,7 @@ An MCP (Model Context Protocol) server for interacting with Azure DevOps using P
 ### 2. Install Dependencies
 
 ```bash
-cd /Users/tiagocunha/Code/projects/ado-mcpserver
+cd /path/to/ado-mcpserver
 npm install
 ```
 
@@ -193,7 +193,7 @@ Add this to your MCP client configuration (e.g., `claude_desktop_config.json`):
   "mcpServers": {
     "ado": {
       "command": "node",
-      "args": ["/Users/tiagocunha/Code/projects/ado-mcpserver/dist/index.js"],
+      "args": ["/path/to/ado-mcpserver/dist/index.js"],
       "env": {
         "AZURE_DEVOPS_PAT": "your_pat_token",
         "AZURE_DEVOPS_ORG": "your_org_name"

@@ -9,7 +9,7 @@ Edit `~/Library/Application Support/Claude/claude_desktop_config.json`:
   "mcpServers": {
     "ado": {
       "command": "node",
-      "args": ["/Users/tiagocunha/Code/projects/ado-mcpserver/dist/index.js"],
+      "args": ["/path/to/ado-mcpserver/dist/index.js"],
       "env": {
         "AZURE_DEVOPS_PAT": "your_pat_token_here",
         "AZURE_DEVOPS_ORG": "your_org_name"
@@ -62,7 +62,7 @@ Create `.cline/mcp-servers.json` in your project:
 ```bash
 export AZURE_DEVOPS_PAT="your_pat_token"
 export AZURE_DEVOPS_ORG="your_org_name"
-node /Users/tiagocunha/Code/projects/ado-mcpserver/dist/index.js
+node /path/to/ado-mcpserver/dist/index.js
 ```
 
 ## Docker Integration

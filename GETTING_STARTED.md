@@ -33,7 +33,7 @@ This guide will help you set up and start using the Azure DevOps MCP Server with
 
 ```bash
 # Navigate to the project directory
-cd /Users/tiagocunha/Code/projects/ado-mcpserver
+cd /path/to/ado-mcpserver
 
 # Copy the environment template
 cp .env.example .env
@@ -77,7 +77,7 @@ Press `Ctrl+C` to stop.
 
 1. **Build the server** (if not done already):
    ```bash
-   cd /Users/tiagocunha/Code/projects/ado-mcpserver
+   cd /path/to/ado-mcpserver
    npm run build
    ```
 
@@ -92,7 +92,7 @@ Press `Ctrl+C` to stop.
      "mcpServers": {
        "ado": {
          "command": "node",
-         "args": ["/Users/tiagocunha/Code/projects/ado-mcpserver/dist/index.js"],
+         "args": ["/path/to/ado-mcpserver/dist/index.js"],
          "env": {
            "AZURE_DEVOPS_PAT": "your_pat_token",
            "AZURE_DEVOPS_ORG": "your_org_name"

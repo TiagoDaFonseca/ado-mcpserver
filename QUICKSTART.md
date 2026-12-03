@@ -3,7 +3,7 @@
 ## 1-Minute Setup
 
 ```bash
-cd /Users/tiagocunha/Code/projects/ado-mcpserver
+cd /path/to/ado-mcpserver
 cp .env.example .env
 # Edit .env with your PAT and org name
 npm install && npm run build && npm start
@@ -19,7 +19,7 @@ npm install && npm run build && npm start
   "mcpServers": {
     "ado": {
       "command": "node",
-      "args": ["/Users/tiagocunha/Code/projects/ado-mcpserver/dist/index.js"],
+      "args": ["/path/to/ado-mcpserver/dist/index.js"],
       "env": {
         "ADO_PAT": "your_pat_here",
         "ADO_ORG_NAME": "your_org_here"

@@ -32,7 +32,7 @@ This project is a fully functional MCP (Model Context Protocol) server that enab
 
 ```bash
 # 1. Navigate to project
-cd /Users/tiagocunha/Code/projects/ado-mcpserver
+cd /path/to/ado-mcpserver
 
 # 2. Install dependencies
 npm install
@@ -118,7 +118,7 @@ The MCP server exposes these tools to Claude and other AI assistants:
   "mcpServers": {
     "ado": {
       "command": "node",
-      "args": ["/Users/tiagocunha/Code/projects/ado-mcpserver/dist/index.js"],
+      "args": ["/path/to/ado-mcpserver/dist/index.js"],
       "env": {
         "AZURE_DEVOPS_PAT": "your_pat_token",
         "AZURE_DEVOPS_ORG": "your_org_name"

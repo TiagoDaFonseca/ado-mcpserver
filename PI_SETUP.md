@@ -12,7 +12,7 @@
 Added the "ado" MCP server configuration:
 ```json
 "ado": {
-  "command": "/Users/tiagocunha/Code/projects/ado-mcpserver/start-mcp.sh",
+  "command": "/path/to/ado-mcpserver/start-mcp.sh",
   "env": {
     "AZURE_DEVOPS_PAT": "${AZURE_DEVOPS_PAT}",
     "AZURE_DEVOPS_ORG": "${AZURE_DEVOPS_ORG}"
@@ -30,7 +30,7 @@ export AZURE_DEVOPS_PAT="your_actual_pat_token_here"
 export AZURE_DEVOPS_ORG="your_actual_org_name_here"
 ```
 
-### 3. /Users/tiagocunha/Code/projects/ado-mcpserver/start-mcp.sh
+### 3. /path/to/ado-mcpserver/start-mcp.sh
 Wrapper script that ensures Node.js is found and starts the MCP server.
 
 ## What You Need To Do
@@ -156,7 +156,7 @@ source ~/.zshrc
 ```bash
 AZURE_DEVOPS_PAT="your_token" \
 AZURE_DEVOPS_ORG="your_org" \
-/Users/tiagocunha/Code/projects/ado-mcpserver/start-mcp.sh
+/path/to/ado-mcpserver/start-mcp.sh
 ```
 
 Should output: `ADO MCP server started successfully`
